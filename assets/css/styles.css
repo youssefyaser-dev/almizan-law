@@ -175,6 +175,9 @@ input, select, textarea { font: inherit; color: inherit; }
 .btn--outline-light { --btn-bg: transparent; --btn-fg: #fff; border-color: rgba(255, 255, 255, 0.35); }
 .btn--outline-light:hover { --btn-bg: rgba(255, 255, 255, 0.08); }
 .btn--sm { padding: 9px 16px; font-size: 14px; }
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn--lg svg { width: 20px; height: 20px; }
+.btn--sm svg { width: 16px; height: 16px; }
 .btn--lg { padding: 16px 30px; font-size: 16px; }
 .btn--block { width: 100%; }
 .btn--wa { --btn-bg: #1f7a4d; --btn-fg: #fff; }
@@ -738,6 +741,7 @@ a.hero__card-row:hover { background: rgba(201, 168, 109, 0.14); border-color: rg
 .cta-band h2 { color: #fff; font-size: clamp(24px, 2.6vw, 34px); }
 .cta-band p { color: #b3bfc7; margin-top: 10px; }
 .cta-band__actions { display: flex; flex-direction: column; gap: 10px; }
+.cta-band__actions .btn { width: 100%; }
 
 /* ---------- 10. Booking wizard ---------- */
 .booking-wrap { display: grid; grid-template-columns: 1fr 340px; gap: 32px; align-items: start; }
