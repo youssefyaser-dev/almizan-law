@@ -71,6 +71,9 @@ input, select, textarea { font: inherit; color: inherit; }
   border-radius: 4px;
 }
 
+[tabindex='-1']:focus,
+[tabindex='-1']:focus-visible { outline: none; }
+
 ::selection { background: var(--gold-soft); color: var(--ink); }
 
 /* ---------- 3. Layout helpers ---------- */
