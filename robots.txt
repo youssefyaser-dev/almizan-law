@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://youssefyaser-dev.github.io/almizan-law/sitemap.xml
