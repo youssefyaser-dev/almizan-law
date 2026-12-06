@@ -44,8 +44,11 @@ html {
   scroll-padding-top: 96px;
 }
 
+html { overflow-x: hidden; }
+
 body {
   margin: 0;
+  overflow-x: hidden;
   background: var(--paper);
   color: var(--text);
   font-family: var(--font-body);
@@ -747,7 +750,9 @@ a.hero__card-row:hover { background: rgba(201, 168, 109, 0.14); border-color: rg
 .cta-band__actions .btn { width: 100%; }
 
 /* ---------- 10. Booking wizard ---------- */
-.booking-wrap { display: grid; grid-template-columns: 1fr 340px; gap: 32px; align-items: start; }
+.booking-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 32px; align-items: start; }
+.booking-wrap > * { min-width: 0; }
+.panel, .summary, .lookup { min-width: 0; }
 
 .steps {
   display: flex;
@@ -829,6 +834,7 @@ a.hero__card-row:hover { background: rgba(201, 168, 109, 0.14); border-color: rg
 .dates {
   display: flex;
   gap: 10px;
+  max-width: 100%;
   overflow-x: auto;
   padding-bottom: 8px;
   scroll-snap-type: x mandatory;
@@ -1221,7 +1227,7 @@ a.hero__card-row:hover { background: rgba(201, 168, 109, 0.14); border-color: rg
 @media (max-width: 1080px) {
   .hero__inner { grid-template-columns: 1fr; gap: 40px; padding-block: 64px; }
   .hero__card { max-width: 520px; }
-  .booking-wrap { grid-template-columns: 1fr; }
+  .booking-wrap { grid-template-columns: minmax(0, 1fr); }
   .summary { position: static; }
   .article-layout { grid-template-columns: 1fr; }
   .article-aside { position: static; }
