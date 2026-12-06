@@ -323,7 +323,7 @@
           '<div><span>اليوم</span><strong>' + U.fmtDateLong(booking.date) + '</strong></div>' +
           '<div><span>الموعد</span><strong>' + U.fmtTime(booking.slot) + ' — ' + (t ? t.dur : 30) + ' دقيقة</strong></div>' +
           '<div><span>الاسم</span><strong>' + booking.name + '</strong></div>' +
-          '<div><span>الهاتف</span><strong>' + booking.phone + '</strong></div>' +
+          '<div><span>الهاتف</span><strong><span dir="ltr">' + booking.phone + '</span></strong></div>' +
           '<div><span>قيمة الاستشارة</span><strong>' + money(t ? t.price : 0) + ' ج.م</strong></div>' +
         '</div>' +
         '<div class="confirm__actions">' +
@@ -331,7 +331,7 @@
           '<a class="btn btn--wa" id="waBtn" href="' + U.whatsappLink(waText) + '" target="_blank" rel="noopener">تأكيد عبر واتساب</a>' +
           '<a class="btn btn--ghost" href="status.html?ref=' + encodeURIComponent(booking.ref) + '">متابعة حالة الحجز</a>' +
         '</div>' +
-        '<p class="small muted" style="margin-top:18px">للتعديل أو الإلغاء: 0100 123 4567</p>' +
+        '<p class="small muted" style="margin-top:18px">للتعديل أو الإلغاء: <span dir="ltr">0100 123 4567</span></p>' +
       '</div>';
     var ics = document.getElementById('icsBtn');
     if (ics) ics.addEventListener('click', function () { downloadICS(booking); });
