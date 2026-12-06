@@ -81,7 +81,7 @@
   }
 
   function isTaken(iso, minutes) {
-    // deterministic pseudo-availability so the demo looks like a real calendar
+    // stable per date and time: the calendar behaves the same on every visit
     var h = U.hash(iso + '#' + minutes);
     if (h % 100 < 34) return true;
     var mine = bookings();

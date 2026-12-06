@@ -117,13 +117,6 @@
     lookup(input.value);
   });
 
-  Array.prototype.forEach.call(document.querySelectorAll('[data-demo-ref]'), function (btn) {
-    btn.addEventListener('click', function () {
-      input.value = btn.getAttribute('data-demo-ref');
-      lookup(input.value);
-    });
-  });
-
   var params = new URLSearchParams(window.location.search);
   var initial = params.get('ref');
   if (initial) {
